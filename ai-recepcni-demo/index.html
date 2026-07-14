@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chytrá Recepční — testovací demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Testovací MVP pro České Budějovice</p>
+          <h1>Chytrá Recepční pro lokální podniky</h1>
+          <p class="hero__lead">
+            Ukázka virtuální recepční, která odpovídá zákazníkům 24/7,
+            sbírá poptávky a připraví majiteli přehledný lead k potvrzení.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#demo">Vyzkoušet demo</a>
+            <a class="button button--secondary" href="#pricing">Ceník testu</a>
+          </div>
+        </div>
+        <aside class="stats-card" aria-label="Co demo ukazuje">
+          <strong>Co otestuješ za 14 dní</strong>
+          <ul>
+            <li>Kolik lidí se zeptá mimo otevírací dobu</li>
+            <li>Kolik poptávek chatbot získá</li>
+            <li>Jaké otázky zákazníci opakují nejčastěji</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section" id="segments">
+        <p class="eyebrow">První cílovky</p>
+        <h2>Vyber obor a chatbot změní tón i otázky</h2>
+        <div class="segment-grid" role="list">
+          <button class="segment-card is-active" data-profile="massage" role="listitem">
+            <span>Masáže / fyzio</span>
+            <small>Rezervace termínu, typ procedury, bolest/problém</small>
+          </button>
+          <button class="segment-card" data-profile="beauty" role="listitem">
+            <span>Kosmetika / řasy</span>
+            <small>Služba, termín, alergie, kontakt</small>
+          </button>
+          <button class="segment-card" data-profile="autoservice" role="listitem">
+            <span>Autoservis</span>
+            <small>Typ vozu, problém, SPZ, preferovaný termín</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="demo-layout section" id="demo">
+        <div class="panel">
+          <p class="eyebrow">Demo scénář</p>
+          <h2 id="profileTitle">Masážní studio Relax CB</h2>
+          <p id="profileDescription">
+            Chatbot odpoví na cenu, dostupnost, adresu a sesbírá poptávku na masáž nebo fyzio konzultaci.
+          </p>
+          <div class="quick-prompts" aria-label="Rychlé otázky">
+            <button data-message="Dobrý den, máte zítra volno po 17:00?">Volný termín</button>
+            <button data-message="Kolik stojí sportovní masáž?">Ceník</button>
+            <button data-message="Kde parkuju?">Parkování</button>
+          </div>
+          <div class="lead-preview">
+            <h3>Lead pro majitele</h3>
+            <dl id="leadPreview">
+              <div><dt>Jméno</dt><dd>—</dd></div>
+              <div><dt>Kontakt</dt><dd>—</dd></div>
+              <div><dt>Služba</dt><dd>—</dd></div>
+              <div><dt>Termín</dt><dd>—</dd></div>
+              <div><dt>Poznámka</dt><dd>—</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="chat" aria-label="Ukázka chatbota">
+          <div class="chat__header">
+            <div>
+              <strong id="botName">Recepční Relax CB</strong>
+              <span>Online · odpověď ihned</span>
+            </div>
+            <button id="resetChat" class="icon-button" aria-label="Resetovat chat">↺</button>
+          </div>
+          <div id="chatMessages" class="chat__messages" aria-live="polite"></div>
+          <form id="chatForm" class="chat__form">
+            <input id="chatInput" type="text" placeholder="Napište dotaz zákazníka…" autocomplete="off" />
+            <button type="submit">Odeslat</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section value-grid">
+        <article>
+          <h3>Pro podnik</h3>
+          <p>Majitel dostane hotovou poptávku místo dlouhého dopisování se zákazníkem.</p>
+        </article>
+        <article>
+          <h3>Pro zákazníka</h3>
+          <p>Dostane okamžitou odpověď i večer, o víkendu nebo během špičky.</p>
+        </article>
+        <article>
+          <h3>Pro test</h3>
+          <p>Po 14 dnech jde ukázat počet konverzací, poptávek a nejčastější dotazy.</p>
+        </article>
+      </section>
+
+      <section class="section pricing" id="pricing">
+        <p class="eyebrow">Nabídka pro první klienty</p>
+        <h2>14 dní zdarma, potom jednoduchý měsíční tarif</h2>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Start</h3>
+            <p class="price">990 Kč / měsíc</p>
+            <ul>
+              <li>Webový chat nebo samostatný odkaz</li>
+              <li>FAQ, ceník, adresa a sběr poptávek</li>
+              <li>E-mailový přehled nových leadů</li>
+            </ul>
+          </article>
+          <article class="price-card price-card--featured">
+            <h3>Pro</h3>
+            <p class="price">1 990 Kč / měsíc</p>
+            <ul>
+              <li>Vše ze Start</li>
+              <li>Více služeb a pokročilejší scénáře</li>
+              <li>Měsíční report a úpravy podle dotazů</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

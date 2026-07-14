@@ -304,3 +304,21 @@ Pak stačí přidat provider do `providers.json` jako standardní `events` feed:
 ```
 
 Skript používá náhodné zpoždění mezi requesty (omezení blokace) a ukládá výstup rovnou v normalizovaném tvaru.
+
+## Chytrá Recepční — lokální AI demo
+
+V repozitáři je nově i statické demo pro ověření služby **AI recepční pro lokální podniky**.
+
+Nejjednodušší spuštění na Windows: dvakrát klikni na `START_AI_RECEPCNI.bat`.
+
+Ruční spuštění: otevři soubor `ai-recepcni-demo/index.html` v prohlížeči.
+
+Varianta přes lokální server:
+
+```bash
+python3 -m http.server 8080
+```
+
+Potom otevři `http://localhost:8080/ai-recepcni-demo/`.
+
+Demo je v adresáři `ai-recepcni-demo/` a slouží k rychlé prezentaci konceptu pro masáže/fyzio, kosmetiku a autoservis.
